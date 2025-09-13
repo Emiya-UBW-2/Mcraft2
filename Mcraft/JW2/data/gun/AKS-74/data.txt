@@ -1,0 +1,43 @@
+Name=AKS-74
+
+Info=空挺部隊、搭乗員向けの突撃銃。
+Info=シンプルな構造により信頼性が高い。
+Info=ストックを折りたたむことで超至近での交戦にも対応できる。
+
+Info_Eng=Assault rifle for airborne troops and crew. 
+Info_Eng=High reliability due to simple structure. 
+Info_Eng=By folding the stock= it can be used in extremely close combat.
+
+Weight=3500
+WeaponType=Main
+UnlockScore=2500
+IsCustomize=True
+
+ShotRate=600
+RecoilPower=120
+RecoilReturn=0.8
+RecoilScaleRate=5
+shottype=FULL
+usehumanAnim=4
+soundsel=3
+reloadType=MAG
+stockType=straight
+isHoldOpen=false
+
+Slot0Type=Magazine
+Slot0IsNeed=true
+Slot0Item=AK_6L20
+Slot0Item=AK_6L20_jungle
+
+Slot1Type=Sight
+Slot1IsNeed=false
+Slot1Item=OKP7
+Slot2Item=MTK83_ACOG
+
+Cocking=0
+Open=1
+ReloadStart_Empty=2
+ReloadStart=2
+ReloadEnd=2
+
+end

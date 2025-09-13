@@ -1,0 +1,32 @@
+Name=Mk2 HandGrenade
+
+Info=遮蔽生成手榴弾。
+Info=投げたあと3.5秒後に起動し、遮蔽物を形成する。
+
+Info_Eng=Shield-generating grenade.
+Info_Eng=Activates 3.5 seconds after being thrown, creating a shield.
+
+Weight=310
+WeaponType=Gadget
+UnlockScore=0
+IsCustomize=false
+
+usehumanAnim=3
+
+IsThrowWeapon=True
+ThrowWeaponType=Build
+
+CanADS=False
+CanSwitch=False
+stockType=none
+
+ThrowReady=0
+Throw=1
+
+useammo0=FragRGD
+
+Slot0Type=Magazine
+Slot0IsNeed=true
+Slot0Item=HasGrenade
+
+end

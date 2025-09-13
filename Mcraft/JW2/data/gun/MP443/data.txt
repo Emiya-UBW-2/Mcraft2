@@ -1,0 +1,34 @@
+Name=MP443 Handgun
+
+Info=最新のいわゆるヤリギン拳銃。
+Info=大容量のマガジンを保持しており、戦闘力が高い。
+
+Info_Eng=A handgun equipped with a double column magazine and decocking function.
+Info_Eng=High-end product with excellent durability, accuracy, and recoil.
+Info_Eng=Ideal as a back-up gun.
+
+Weight=950
+WeaponType=Sub
+UnlockScore=4000
+IsCustomize=false
+
+ShotRate=600
+RecoilPower=80
+RecoilReturn=0.9
+RecoilScaleRate=2
+shottype=SEMI
+usehumanAnim=1
+soundsel=2
+reloadType=MAG
+CanSwitch=False
+stockType=none
+
+Slot0Type=Magazine
+Slot0IsNeed=true
+Slot0Item=MP443Mag
+
+Hammer=0
+Cocking=1
+Open=2
+
+end

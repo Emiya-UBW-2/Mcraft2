@@ -1,0 +1,42 @@
+Name=Type 20 Early Stock
+
+Info=ストックされていた20式小銃の試作品。
+Info=一般品と同様の機能を保持している。
+Info=最新の設計により取り回しの良さを誇る。
+
+Info_Eng=A prototype of the Type 20 rifle that was in stock.
+Info_Eng=It has the same functions as the standard model.
+Info_Eng=It boasts easy handling thanks to its latest design.
+
+Weight=3500
+WeaponType=Main
+UnlockScore=5000
+IsCustomize=True
+
+ShotRate=850
+RecoilPower=50
+RecoilReturn=0.7
+RecoilScaleRate=5
+shottype=FULL
+usehumanAnim=0
+soundsel=1
+reloadType=MAG
+stockType=straight
+
+Slot0Type=Magazine
+Slot0IsNeed=true
+Slot0Item=STANAG_30
+Slot0Item=M16DMag
+
+Slot1Type=Sight
+Slot1IsNeed=true
+Slot1Item=iron20
+Slot1Item=APCOMP2
+Slot1Item=ACOG
+
+Open=0
+ReloadStart_Empty=1
+ReloadStart=1
+ReloadEnd=1
+
+end

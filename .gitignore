@@ -1,0 +1,11 @@
+﻿################################################################################
+# この .gitignore ファイルは Microsoft(R) Visual Studio によって自動的に作成されました。
+################################################################################
+
+/.vs
+/Mcraft/.vs/Mcraft
+/Mcraft/Project/x64
+/Mcraft/Project/Log.txt
+/Mcraft/Project/project.pdb
+/Mcraft/Project/data/Sound/BGM
+/Mcraft/JW2/data/Sound/BGM
